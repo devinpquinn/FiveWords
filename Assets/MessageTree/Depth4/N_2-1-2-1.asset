@@ -12,11 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 698bfddd042264740b675686f223d9da, type: 3}
   m_Name: N_2-1-2-1
   m_EditorClassIdentifier: Assembly-CSharp::MessageNode
-  word: 
+  word: an
   parent: {fileID: 11400000, guid: c9315e07cc0cd794ab400383b7c22fa0, type: 2}
   choices:
   - {fileID: 11400000, guid: e3e4c46234896e54c8f38afccbf5f176, type: 2}
   - {fileID: 11400000, guid: 5b34682874e31de44b4f8f044d4bfebc, type: 2}
   - {fileID: 11400000, guid: a8c9e8a3de6bb3140b188399b2435025, type: 2}
-  endPunctuation: .
   response: []

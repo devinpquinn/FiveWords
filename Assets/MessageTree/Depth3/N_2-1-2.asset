@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 698bfddd042264740b675686f223d9da, type: 3}
   m_Name: N_2-1-2
   m_EditorClassIdentifier: Assembly-CSharp::MessageNode
-  word: a
+  word: not
   parent: {fileID: 11400000, guid: cab7fceb20b994d468cc7878b83774fd, type: 2}
   choices:
   - {fileID: 11400000, guid: f5e188baa87811a4c87d9fa52e822b4a, type: 2}
