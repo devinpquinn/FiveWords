@@ -18,4 +18,10 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  response: []
+  response:
+  - I know I only gave you five words and that isn't a lot
+  - But you could barely have constructed a more vague noncommittal message
+  - You could have said blah blah blah blah blah and Id have more to work off of
+  - Half my fault half yours
+  - Thats five words and that actually would have been a much better answer by miles
+  - Maybe try again and use that
