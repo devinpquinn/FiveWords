@@ -12,10 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 698bfddd042264740b675686f223d9da, type: 3}
   m_Name: N_2-1-2-1-2
   m_EditorClassIdentifier: Assembly-CSharp::MessageNode
-  word: dumbass
+  word: idiot
   parent: {fileID: 11400000, guid: f5e188baa87811a4c87d9fa52e822b4a, type: 2}
   choices:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  response: []
+  response:
+  - Top 15 nicest things you've ever said to me unfortunately
+  - Bold
+  - Unapologetic
+  - Kind of saucy. I dig it
+  - Im an idiot either way this goes. Either I WAS an idiot or I AM being an idiot
+    rn
+  - So if youre feeling morosexual hit me up
