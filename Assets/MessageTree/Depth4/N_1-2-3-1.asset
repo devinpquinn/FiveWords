@@ -19,6 +19,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 401469ebe65f9bc43927fd4e4e57d84b, type: 2}
   - {fileID: 11400000, guid: 27fc547f65efac94f913c186abfb160a, type: 2}
   response:
-  - Congratulations you've done it
-  - You've smashed the code and broken the chains of my nefarious riddle
-  - You're safe now. Fly free little bird
+  - Congratulations youve done it
+  - Youve smashed the code and broken the chains of my nefarious riddle
+  - Youre safe now. Fly free little bird

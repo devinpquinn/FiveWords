@@ -18,5 +18,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b73d4ace42c3a2c48bc21922717251e2, type: 2}
   - {fileID: 11400000, guid: 1381813077e0ef0498bf92daf4e423c9, type: 2}
   - {fileID: 11400000, guid: 2ed834a81919529409cf73878dbe1eb8, type: 2}
-  endPunctuation: .
   response: []
