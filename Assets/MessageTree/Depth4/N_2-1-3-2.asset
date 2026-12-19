@@ -18,4 +18,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fe837b1276914894190da0f1600cd081, type: 2}
   - {fileID: 11400000, guid: 4d6861d01477e1749aa7f7d00ed38c16, type: 2}
   - {fileID: 11400000, guid: c6277c36d640b864eb581205280e4c5f, type: 2}
-  response: []
+  response:
+  - Worst *so far*
+  - Youre still young
